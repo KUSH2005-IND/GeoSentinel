@@ -1,8 +1,8 @@
 # requirements.txt — Satellite Encroachment Detection PoC
 
 # Core scientific
-numpy>=1.24.0
-scipy>=1.10.0
+numpy
+scipy
 
 # Raster / GIS
 rasterio
@@ -11,19 +11,18 @@ shapely
 pyproj
 
 # Image Processing
-opencv-python>=4.8.0
-Pillow>=10.0.0
+opencv-python-headless
+Pillow
 
 # Visualization / Dashboard
-streamlit>=1.28.0
-folium>=0.15.0
-streamlit-folium>=0.15.0
+streamlit
+folium
+streamlit-folium
 
 # Data
-pandas>=2.0.0
-
+pandas
 # Utilities
-tqdm>=4.65.0
+tqdm
 
 # OSM data acquisition (optional — uncomment if needed)
 # osmnx>=1.6.0
